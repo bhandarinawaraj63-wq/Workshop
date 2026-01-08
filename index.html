@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+</head>
+<body>
+    <input id="val1" placeholder="Enter val1"/>
+    <input id="val2" placeholder="Enter val2"/>
+
+<button onclick="Add();">
+    
+     Add
+</button>   
+<p id="result">Result</p>
+
+    <script>
+          function Add(){
+        const val1= Number(document.getElementById("val1").value)
+         const val2= Number(document.getElementById("val2").value)
+         const resultx=document.getElementById("result")
+         const res = val1+val2
+         resultx.innerHTML = (res)
+         }
+         </script>
+</body>
+</html>
